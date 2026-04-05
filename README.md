@@ -1,0 +1,2 @@
+# Smart-System-for-Reducing-Vehicle-Cabin-Overheating
+This Smart IoT System prevents severe overheating in parked vehicles. Powered by an ESP32, it continuously monitors internal temperature and cross-references live weather API data. If the cabin exceeds 40°C and outside air is cooler, it automatically engages ventilation fans to cool the interior. An interactive web dashboard provides live control.
